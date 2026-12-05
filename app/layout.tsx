@@ -3,7 +3,7 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Mulu Girmay | MERN and Flutter Developer',
+  title: 'Mulu Girmay Portfolio',
   description: 'Mulu Girmay is a software engineering student and developer building full-stack web apps and cross-platform mobile apps.',
 }
 

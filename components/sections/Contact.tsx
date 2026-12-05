@@ -1,0 +1,16 @@
+import { Section } from '@/components/Section'
+import { profile } from '@/data/profile'
+
+export function Contact() {
+  return <Section id="contact" title="Contact" className="contact-section">
+    <h3 className="contact-lead serif">Let’s make the next screen feel intentional.</h3>
+    <p className="contact-copy">Open to remote and local internships or junior developer roles. Reach out if you’d like to collaborate or discuss an opportunity.</p>
+    <div className="contact-info">
+      <a href={`mailto:${profile.email}`}><b>Email</b><span>{profile.email}</span></a>
+      <a href={`tel:${profile.phoneLink}`}><b>Phone</b><span>{profile.phone}</span></a>
+      <div><b>Location</b><span>{profile.location}</span></div>
+    </div>
+    <a className="contact-button" href={`mailto:${profile.email}`}>Get in touch</a>
+    <div className="social-links"><a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a><a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+  </Section>
+}

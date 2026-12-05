@@ -1,0 +1,15 @@
+export const profile = {
+  name: 'Mulu Girmay',
+  fullName: 'Mulu Girmay Gebru',
+  role: 'MERN and Flutter developer building full-stack web apps and cross-platform mobile apps.',
+  education: 'Addis Ababa University, software engineering.',
+  availability: 'Open to internships and junior roles.',
+  email: 'mgirmay038@gmail.com',
+  phone: '+251 938 011 081',
+  phoneLink: '+251938011081',
+  location: 'Addis Ababa, Ethiopia',
+  github: 'https://github.com/Mulu-Girmay',
+  linkedin: 'https://www.linkedin.com/in/mulu-girmay2127',
+  resume: '/resume.pdf',
+  portrait: '/me.jpg',
+}

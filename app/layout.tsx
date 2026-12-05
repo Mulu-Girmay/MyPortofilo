@@ -3,23 +3,15 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Mulu Girmay | Software Engineering Student',
-  description: 'Portfolio of Mulu Girmay — 3rd-year Software Engineering student at AAU building full-stack web and mobile apps.',
-  icons: {
-    icon: [
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/icon.svg',
-  },
+  title: 'Mulu Girmay | MERN and Flutter Developer',
+  description: 'Mulu Girmay is a software engineering student and developer building full-stack web apps and cross-platform mobile apps.',
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'dark',
+  colorScheme: 'light dark',
   themeColor: [
-    { media: '(prefers-color-scheme: dark)', color: '#0d1722' },
+    { media: '(prefers-color-scheme: dark)', color: '#000000' },
+    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
   ],
 }
 
@@ -29,11 +21,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="bg-background" suppressHydrationWarning>
-      <body
-        className="font-sans antialiased bg-background text-foreground"
-        suppressHydrationWarning
-      >
+    <html lang="en" suppressHydrationWarning>
+      <body>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>

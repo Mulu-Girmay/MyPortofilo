@@ -1,0 +1,50 @@
+export const projects = [
+  {
+    title: 'worldGram',
+    stack: 'React, Redux Toolkit, Node.js, Express, MongoDB, Socket.IO, JWT',
+    description: 'A Telegram-style messaging app with private chats, group channels and real-time updates. Role-based access for group admins, deployed on Vercel and Render.',
+    categories: ['full-stack'],
+    live: 'https://world-gram.vercel.app',
+    source: 'https://github.com/Mulu-Girmay/worldGram',
+  },
+  {
+    title: 'QuickReach',
+    stack: 'React, Node.js, Express, MongoDB, Socket.IO, JWT',
+    description: 'An emergency response system. Verified users send alerts and get real-time responses, with alert history stored behind a clean REST API.',
+    categories: ['full-stack'],
+    live: 'https://quickreach-tawny.vercel.app',
+    source: 'https://github.com/Mulu-Girmay/Quickreach',
+  },
+  {
+    title: 'Kebu RMS',
+    stack: 'React, TypeScript, REST APIs',
+    description: 'A restaurant management system for day-to-day operations, built during my internship at SWENETX Technology.',
+    categories: ['frontend'],
+    live:'https://kebu-resturant.vercel.app/',
+    source: 'https://github.com/Mulu-Girmay/kebu-rms-frontend',
+  },
+  {
+    title: 'Legal Blog',
+    stack: 'React, Vite, Express, MongoDB, Mongoose',
+    description: 'A full-stack legal blog and Q&A platform.',
+    categories: ['full-stack'],
+    live:'https://blog-rouge-six-12.vercel.app/',
+    source: 'https://github.com/Mulu-Girmay/Blog',
+  },
+  {
+    title: 'CryptoMobileApp',
+    stack: 'Flutter, Dart, REST API',
+    description: 'A cross-platform Android and iOS app that shows live cryptocurrency prices from a public API.',
+    categories: ['mobile'],
+    
+    source: 'https://github.com/Mulu-Girmay/CryptoMobileApp',
+  },
+  {
+    title: 'Dr. Sol Portfolio',
+    stack: 'Next.js 16, React 19, Tailwind CSS 4, TypeScript',
+    description: 'A responsive portfolio site for a physician, with services, statistics, testimonials and an appointment form.',
+    categories: ['frontend'],
+    live:'https://doctor-solomon.vercel.app/',
+    source: 'https://github.com/Mulu-Girmay/Dr-SolPortofolio',
+  },
+]

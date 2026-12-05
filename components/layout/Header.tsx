@@ -20,7 +20,9 @@ export function Header() {
       <nav className="site-nav" aria-label="Main navigation">
         {links.map((link) => <Link key={link.href} className={link.hide ? 'hide' : ''} href={link.href} onClick={() => setOpen(false)}>{link.label}</Link>)}
         <ThemeToggle />
-        <button className="mobile-menu" type="button" aria-label="Toggle navigation" aria-expanded={open} onClick={() => setOpen(!open)}>Menu</button>
+        <button className={`mobile-menu${open ? ' is-open' : ''}`} type="button" aria-label={open ? 'Close navigation' : 'Open navigation'} aria-expanded={open} onClick={() => setOpen(!open)}>
+          <span /><span /><span />
+        </button>
       </nav>
       {open && <nav className="mobile-nav" aria-label="Mobile navigation">{links.map((link) => <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</Link>)}</nav>}
     </header>

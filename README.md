@@ -17,10 +17,10 @@ My Personal portfolio website
 - **Structured Portfolio Sections:**
   - **About Me:** Summary of background, engineering focus, and core strengths.
   - **Experience:** Paid Software Engineering Internship at SWENETX Technology (Kebu Restaurant Management System).
-  - **Work:** Selected projects (`worldGram`, `QuickReach`, `Kebu RMS`, `Legal Blog`, `CryptoMobileApp`, `Dr. Sol Portfolio`) with expandable details and live/source links.
+  - **Work:** Selected projects (`worldGram`, `QuickReach`, `Kebu RMS`, `Legal Blog`, `CryptoMobileApp`, `Dr. Sol Portfolio`) with click-to-expand preview images, explanations, and live/source links.
   - **Skills:** Categorized technical skills across Languages, Frontend, Backend, Mobile, Databases, Tools & Practices, and AI Integration.
   - **Contact:** Direct email, phone, location, and GitHub/LinkedIn links.
-- **Dedicated Projects Catalog (`/projects`):** Filterable project listing by category (`All`, `Frontend`, `Full stack`, `Mobile`, `AI integrated`) synced with URL hash fragments.
+- **Dedicated Projects Catalog (`/projects`):** Filterable **My Works** listing including `SabawyanShop` and all featured projects, filterable by category (`All`, `Frontend`, `Full stack`, `Mobile`, `AI integrated`) and synced with URL hash fragments.
 - **Mobile Section Transitions:** IntersectionObserver-powered reveal animations on mobile viewports (`MobileSectionTransition`).
 
 ## Project Structure

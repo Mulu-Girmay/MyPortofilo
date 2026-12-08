@@ -10,7 +10,10 @@ export function Contact() {
       <a href={`tel:${profile.phoneLink}`}><b>Phone</b><span>{profile.phone}</span></a>
       <div><b>Location</b><span>{profile.location}</span></div>
     </div>
-    <a className="contact-button" href={`mailto:${profile.email}`}>Get in touch</a>
+    <div className="contact-actions">
+      <a className="contact-button" href={`mailto:${profile.email}`}>Get in touch</a>
+      <a className="contact-button contact-button-secondary" href={profile.resume} download="Mulu-Girmay-Gebru-CV.pdf">Download CV <span aria-hidden="true">↓</span></a>
+    </div>
     <div className="social-links"><a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a><a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
   </Section>
 }

@@ -14,6 +14,11 @@ export function Hero() {
             <h1 className="serif">Mulu<br />Girmay</h1>
             <p>{profile.role}</p>
             <small>{profile.education} {profile.availability}</small>
+            <div className="hero-actions">
+              <a className="hero-cv" href={profile.resume} download="Mulu-Girmay-Gebru-CV.pdf">
+                Download CV <span aria-hidden="true">↓</span>
+              </a>
+            </div>
           </div>
           <Portrait />
         </div>

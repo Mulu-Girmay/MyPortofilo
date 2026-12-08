@@ -1,6 +1,6 @@
 # Mulu Girmay — Portfolio
 
-Personal portfolio website for **Mulu Girmay Gebru**, a fourth-year software engineering student at Addis Ababa University (AI Stream) and full-stack web & cross-platform mobile developer specializing in the MERN stack and Flutter.
+My Personal portfolio website 
 
 ## Tech Stack
 

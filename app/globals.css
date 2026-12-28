@@ -197,12 +197,25 @@ a { color: inherit; }
   .contact-info > * + * { padding-left: 0; border-top: 1px solid var(--line); border-left: 0; }
 }
 @media (max-width: 560px) {
-  .hero { height: auto; min-height: 0; }
-  .hero-inner { height: auto; min-height: 580px; }
-  .hero-bottom { grid-template-columns: minmax(0, 1fr) minmax(120px, 34%); gap: 14px; margin-top: clamp(48px, 7vh, 72px); padding-bottom: 36px; }
-  .hero-portrait { width: 100%; max-width: none; }
-  .hero-intro h1 { font-size: clamp(66px, 17vw, 100px); }
-  .hero-intro p { margin-top: 22px; }
+  .hero { height: auto; min-height: 0; background: var(--bg); color: var(--fg); }
+  .hero-inner { height: auto; min-height: 0; }
+  .hero .site-header { padding-top: 18px; }
+  .hero .site-header > a { display: flex; align-items: center; gap: 12px; font-family: var(--font-serif); font-size: 19px; font-weight: 400; }
+  .hero .site-header > a strong { font-weight: 400; }
+  .hero .site-header > a::before { width: 52px; height: 52px; flex: none; border: 2px solid var(--fg); border-radius: 50%; background: url('/me.jpg') center 20% / cover no-repeat; content: ''; }
+  .hero .theme-button, .hero .mobile-menu { width: 44px; height: 44px; border-color: var(--line); background: var(--bg); color: var(--fg); }
+  .hero-bottom { flex: none; display: block; margin-top: 0; padding-bottom: 18px; }
+  .hero-intro { display: contents; }
+  .hero-intro h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .hero-intro p { width: auto; max-width: 15ch; margin: clamp(46px, 11vh, 86px) 0 0; padding: 0; background: transparent; font-family: var(--font-serif); font-size: clamp(42px, 10.8vw, 50px); font-weight: 400; line-height: 1; letter-spacing: -.025em; }
+  .hero-intro small { width: auto; margin: 28px 0 0; padding: 0; background: transparent; color: var(--mute); font-size: 15px; line-height: 1.55; }
+  .hero-portrait { display: none; }
+  .hero-actions { position: static; width: auto; margin: 26px 0 0; background: transparent; }
+  .hero-cv { display: flex; justify-content: center; width: 100%; padding: 16px 24px; border-color: var(--fg); border-radius: 99px; background: var(--bg); color: var(--fg); }
+  .hero-cv:hover { background: var(--fg); color: var(--bg); }
+  .hero-cv span { font-size: 0; }
+  .hero-cv span::after { content: '↓'; font-size: 18px; }
+  .hero .mobile-nav { border-color: var(--line); background: var(--bg); color: var(--fg); }
   .site-nav { gap: 14px; }
   .site-header { font-size: 14px; }
   .all-projects-header { font-size: 14px; }

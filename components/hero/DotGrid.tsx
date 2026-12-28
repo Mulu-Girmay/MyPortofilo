@@ -22,7 +22,7 @@ export function DotGrid() {
     const draw = () => {
       const dpr = Math.min(window.devicePixelRatio || 1, 2)
       context.clearRect(0, 0, width, height)
-      context.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--fg').trim()
+      context.fillStyle = getComputedStyle(hero).color
       for (let y = 12; y < height; y += 24) {
         for (let x = 12; x < width; x += 24) {
           const distance = Math.hypot(x - mouseX, y - mouseY)

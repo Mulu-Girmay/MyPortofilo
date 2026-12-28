@@ -51,6 +51,18 @@ export const projects: Project[] = [
     source: 'https://github.com/Mulu-Girmay/Quickreach',
   },
   {
+    title: 'CodeReviewAI',
+    stack: 'React, TypeScript, Vite, Node.js, Express, PostgreSQL, Prisma, OpenAI, Gemini',
+    description: 'An AI-powered code review assistant that analyzes source files for security vulnerabilities, reliability issues, and code quality, then returns structured findings and suggested improvements.',
+    explanation: 'A full-stack code review platform with a React and TypeScript frontend and a Node.js and Express backend. Its provider-independent AI gateway supports OpenAI, Google Gemini, and a mock provider, with retries and fallback handling. The interface supports pasted code and file uploads, configurable review settings, review history, and structured reports. The repository also includes PostgreSQL and Prisma integration, PWA support, and Docker-based deployment.',
+    categories: ['full-stack', 'ai-integrated'],
+    catalogOnly: true,
+    image: '/projects/CodeReviewAI.png',
+    imageWidth: 799,
+    imageHeight: 484,
+    source: 'https://github.com/Mulu-Girmay/CodeReviewAI',
+  },
+  {
     title: 'Kebu RMS',
     stack: 'React, TypeScript, REST APIs',
     description: 'A restaurant management system for day-to-day operations, built during my internship at SWENETX Technology.',
